@@ -11,6 +11,6 @@
     "outDir": "./dist",
     "typeRoots": ["./types"]
   },
-  "include": ["src/**/*.ts", "src/doc/swagger.ts"],
+  "include": ["src/**/*.ts", "src/swagger.ts"],
   "exclude": ["node_modules"]
 }

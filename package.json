@@ -10,18 +10,23 @@
     "test": "npx jest",
     "start": "docker compose up",
     "dev": "npx nodemon src/index.ts",
+    "docs:dev": "vuepress dev docs",
     "swagger": "npx ts-node src/doc/swagger.ts"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
     "@types/express": "^5.0.5",
     "@types/node": "^24.10.2",
+    "@vuepress/bundler-vite": "^2.0.0-rc.26",
+    "@vuepress/theme-default": "^2.0.0-rc.125",
     "eslint": "^9.39.1",
     "nodemon": "^3.1.11",
     "prettier": "^3.6.2",
+    "sass-embedded": "^1.98.0",
     "swagger-autogen": "^2.23.7",
     "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vuepress": "^2.0.0-rc.26"
   },
   "dependencies": {
     "cors": "^2.8.5",
