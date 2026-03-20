@@ -17,6 +17,6 @@ const doc = {
 };
 
 const outputFile = "./swagger.json";
-const routes = ["../app.ts"];
+const routes = ["./app.ts"];
 
 swaggerAutogen({ openapi: "3.0.0" })(outputFile, routes, doc);

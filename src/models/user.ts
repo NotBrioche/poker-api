@@ -9,23 +9,9 @@ const User = new Schema({
     type: String,
     required: true,
   },
-  displayName: {
-    type: String,
-    required: true,
-  },
-  password: {
-    type: String,
-    required: true,
-  },
-  chips: {
-    type: Number,
-    required: true,
-    default: 10000,
-  },
   verified: {
     type: Boolean,
-    required: true,
-    default: false,
+    defaut: false,
   },
 });
 

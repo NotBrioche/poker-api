@@ -11,11 +11,11 @@
     "start": "docker compose up",
     "dev": "npx nodemon src/index.ts",
     "docs:dev": "vuepress dev docs",
-    "swagger": "npx ts-node src/doc/swagger.ts"
+    "swagger": "npx ts-node src/swagger.ts"
   },
   "devDependencies": {
     "@types/cors": "^2.8.19",
-    "@types/express": "^5.0.5",
+    "@types/express": "^5.0.6",
     "@types/node": "^24.10.2",
     "@vuepress/bundler-vite": "^2.0.0-rc.26",
     "@vuepress/theme-default": "^2.0.0-rc.125",
