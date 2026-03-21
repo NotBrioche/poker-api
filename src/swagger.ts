@@ -4,16 +4,10 @@ const doc = {
   info: {
     title: "Poker API",
     description:
-      "API to play poker remotely, with custom UI or even create bots",
+      "API to play poker remotely, with custom UI or even create bots"
   },
-  host: "localhost:3000",
 
-  securityDefinitions: {
-    bearerAuth: {
-      type: "http",
-      scheme: "bearer",
-    },
-  },
+  host: "localhost:3000"
 };
 
 const outputFile = "./swagger.json";

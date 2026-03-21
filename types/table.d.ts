@@ -15,6 +15,7 @@ export interface Player {
 }
 
 export interface Table {
+  _id?: string;
   players: Player[];
   pot: number;
   cards: number[];

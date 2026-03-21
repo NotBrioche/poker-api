@@ -1,8 +1,7 @@
 import { Router } from "express";
-import { tableController } from "../controllers/table";
+import * as controller from "../controllers/table";
 
 const router = Router();
-const controller = new tableController();
 
 router.post("/", controller.create);
 

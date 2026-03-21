@@ -1,12 +1,8 @@
 import { Request, Response } from "express";
 import { createTable } from "../services/table";
 
-export class tableController {
-  constructor() {}
+export async function create(req: Request, res: Response) {
+  const table = await createTable({ cards: [], players: [], pot: 10000 });
 
-  async create(req: Request, res: Response) {
-    const table = await createTable({ cards: [], players: [], pot: 10000 });
-
-    res.status(200).json(table);
-  }
+  res.status(200).json(table);
 }
